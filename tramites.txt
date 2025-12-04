@@ -1,0 +1,18 @@
+	ALTA UEA 
+NOMBRE: null
+MATRICULA: null
+DIVISION: null
+CARRERA: null
+NOMBRE UEA: EDNL
+CLAVE: 12132312
+ESTADO DE LA SOLICITUD: null
+----------------------
+	ALTA UEA 
+NOMBRE: a
+MATRICULA: 2
+DIVISION: a
+CARRERA: a
+NOMBRE UEA: a
+CLAVE: 1
+ESTADO DE LA SOLICITUD: s
+----------------------
